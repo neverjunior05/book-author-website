@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============ META: tells the browser how to render the page ============ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of Never Junior — novelist and essayist. Books, news, and stories that stay with you.">
+  <title>Never Junior — Author | Stories that stay with you</title>
+
+  <!-- ============ FONTS: Fraunces (elegant display serif for headings) + Lora (readable serif for body) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+  <!-- ============ STYLESHEET: all CSS lives in style.css ============ -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ====================================================================
+       1. NAVBAR — brand on the left, links on the right, hamburger on mobile
+       ==================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+
+      <!-- Logo / author name -->
+      <a href="#home" class="brand">Never Junior <span class="fleuron">❦</span></a>
+
+      <!-- Navigation links (becomes a slide-in panel on small screens) -->
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#books">Books</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button: hidden on desktop, shown via CSS at <= 900px -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ====================================================================
+         2. HERO — full-width library background, author name, tagline, CTA
+         ==================================================================== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <!-- Small overline label above the name -->
+          <p class="hero-eyebrow">Novelist · Essayist · Keeper of Odd Tales</p>
+
+          <!-- Author name in large display serif; "Junior" is italic + brass -->
+          <h1 class="hero-title">Never <em>Junior</em></h1>
+
+          <!-- Tagline -->
+          <p class="hero-tagline">Stories that stay with you — quiet, strange, and tender
+            tales gathered from the edges of the ordinary.</p>
+
+          <!-- Call-to-action buttons -->
+          <div class="hero-actions">
+            <a href="#books" class="btn btn-brass">Explore Books</a>
+            <a href="#about" class="btn btn-ghost">About the Author</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thin facts strip pinned to the bottom of the hero -->
+      <div class="hero-facts">
+        <ul>
+          <li>Six Novels</li>
+          <li>Twelve Languages</li>
+          <li>Meridian Prize 2024</li>
+          <li>Written in Harrowgate</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. BOOKS — responsive grid of 6 book cards (CSS Grid: 3 → 2 → 1 cols)
+         Each "cover" is a stock photo + tinted overlay + printed title text
+         ==================================================================== -->
+    <section class="section books" id="books">
+      <div class="container">
+
+        <!-- Section header, styled like a chapter opening -->
+        <div class="section-head reveal">
+          <div class="section-kicker">
+            <span class="chapter">Chapter I</span>
+            <span class="rule"></span>
+          </div>
+          <h2 class="section-title">The Books</h2>
+          <p class="section-sub">Six volumes of fiction and essays, each one a different
+            weather. Pick a spine — any of them will hold.</p>
+        </div>
+
+        <div class="book-grid">
+
+          <!-- Book 1 -->
+          <article class="book-card reveal">
+            <div class="book-cover tint-1">
+              <img src="https://images.pexels.com/photos/16740223/pexels-photo-16740223.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1200" alt="Cover of The Winter Cartographer — a snow-covered house at dusk">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">The Winter Cartographer</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <span class="book-genre">Literary Fiction · 2026</span>
+              <h3 class="book-title">The Winter Cartographer</h3>
+              <p class="book-blurb">A mapmaker is hired to chart a village that appears on
+                no map — and slowly vanishes from his own past.</p>
+              <div class="book-foot">
+                <div class="book-buy">
+                  <span class="book-price">$26</span>
+                  <a href="#latest" class="btn btn-forest btn-sm">Buy Now</a>
+                </div>
+                <a href="#latest" class="text-link">Read More <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="book-card reveal">
+            <div class="book-cover tint-2">
+              <img src="https://images.pexels.com/photos/2683365/pexels-photo-2683365.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1200" alt="Cover of The Lantern Keeper's Daughter — waves crashing on a lighthouse at sunset">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">The Lantern Keeper's Daughter</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <span class="book-genre">Historical · Sea · 2024</span>
+              <h3 class="book-title">The Lantern Keeper's Daughter</h3>
+              <p class="book-blurb">On a storm-bound island, a girl inherits her father's
+                light, his ledgers, and his oldest secret.</p>
+              <div class="book-foot">
+                <div class="book-buy">
+                  <span class="book-price">$18</span>
+                  <a href="#" class="btn btn-forest btn-sm">Buy Now</a>
+                </div>
+                <a href="#" class="text-link">Read More <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="book-card reveal">
+            <div class="book-cover tint-3">
+              <img src="https://images.pexels.com/photos/14723947/pexels-photo-14723947.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1200" alt="Cover of A Field Guide to Vanishing — silhouetted trees in fog">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">A Field Guide to Vanishing</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <span class="book-genre">Folklore · Stories · 2022</span>
+              <h3 class="book-title">A Field Guide to Vanishing</h3>
+              <p class="book-blurb">Twelve tales of the things we lose — and of the things
+                that, patiently, lose us.</p>
+              <div class="book-foot">
+                <div class="book-buy">
+                  <span class="book-price">$16</span>
+                  <a href="#" class="btn btn-forest btn-sm">Buy Now</a>
+                </div>
+                <a href="#" class="text-link">Read More <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="book-card reveal">
+            <div class="book-cover tint-4">
+              <img src="https://images.pexels.com/photos/17323682/pexels-photo-17323682.png?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1200" alt="Cover of Letters from the Undertow — aged handwritten manuscript">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">Letters from the Undertow</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <span class="book-genre">Epistolary · 2021</span>
+              <h3 class="book-title">Letters from the Undertow</h3>
+              <p class="book-blurb">Two strangers exchange letters that always arrive a
+                decade too late — and one that arrives too soon.</p>
+              <div class="book-foot">
+                <div class="book-buy">
+                  <span class="book-price">$15</span>
+                  <a href="#" class="btn btn-forest btn-sm">Buy Now</a>
+                </div>
+                <a href="#" class="text-link">Read More <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book 5 -->
+          <article class="book-card reveal">
+            <div class="book-cover tint-5">
+              <img src="https://images.pexels.com/photos/20547639/pexels-photo-20547639.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1200" alt="Cover of The Orchard of Small Hours — misty sunrise through orchard trees">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">The Orchard of Small Hours</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <span class="book-genre">Literary Fiction · 2019</span>
+              <h3 class="book-title">The Orchard of Small Hours</h3>
+              <p class="book-blurb">Three siblings return to the family orchard to divide
+                what was never meant to be divided.</p>
+              <div class="book-foot">
+                <div class="book-buy">
+                  <span class="book-price">$17</span>
+                  <a href="#" class="btn btn-forest btn-sm">Buy Now</a>
+                </div>
+                <a href="#" class="text-link">Read More <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Book 6 -->
+          <article class="book-card reveal">
+            <div class="book-cover tint-6">
+              <img src="https://images.pexels.com/photos/11282081/pexels-photo-11282081.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1200" alt="Cover of A Theory of Rain — raindrops on a window above night city lights">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">A Theory of Rain</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <span class="book-genre">Essays · 2018</span>
+              <h3 class="book-title">A Theory of Rain</h3>
+              <p class="book-blurb">On weather, grief, windows, and the grammar of letting go.</p>
+              <div class="book-foot">
+                <div class="book-buy">
+                  <span class="book-price">$14</span>
+                  <a href="#" class="btn btn-forest btn-sm">Buy Now</a>
+                </div>
+                <a href="#" class="text-link">Read More <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.book-grid -->
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. ABOUT — portrait + bio with drop cap + awards/achievements list
+         ==================================================================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Left column: framed portrait photo -->
+          <figure class="about-photo reveal">
+            <img src="https://images.pexels.com/photos/6037387/pexels-photo-6037387.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=1200" alt="Never Junior writing by candlelight in his study">
+            <figcaption>The author at work in his study, Harrowgate — autumn 2025.</figcaption>
+          </figure>
+
+          <!-- Right column: chapter heading, bio, achievements -->
+          <div class="about-text reveal">
+            <div class="section-kicker">
+              <span class="chapter">Chapter II</span>
+              <span class="rule"></span>
+            </div>
+            <h2 class="section-title">The Author</h2>
+
+            <!-- Bio: first paragraph uses a decorative drop cap (see .dropcap in CSS) -->
+            <p class="dropcap">Never Junior grew up above a bookbindery in Harrowgate, where
+              the smell of glue and cut paper passed for weather. He published his first story
+              at nineteen, his first novel a decade later, and spent the years in between
+              learning how to listen — to rooms, to coastlines, to the small hours when the
+              truth tends to speak.</p>
+            <p>His novels move between folklore and the domestic, the salt sea and the kitchen
+              table, and have been translated into twelve languages. He writes slowly, reads
+              aloud to a very patient cat named Footnote, and believes a book should be a
+              weather system you can carry in a coat pocket.</p>
+
+            <!-- Achievements / awards list -->
+            <h3 class="mini-heading">Awards &amp; Honours</h3>
+            <ul class="achievements">
+              <li>Winner, Meridian Prize for Fiction 2024 — <em>The Lantern Keeper's Daughter</em></li>
+              <li>Shortlisted, Alder &amp; Vale Story Prize 2022 — <em>A Field Guide to Vanishing</em></li>
+              <li>“Book of the Year” in three national newspapers</li>
+              <li>Writer-in-Residence, Harrowgate Public Library, 2023</li>
+              <li>Translated into twelve languages, from Norwegian to Japanese</li>
+            </ul>
+
+            <p class="signature">— N. Junior</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. FEATURED / LATEST RELEASE — one book highlighted on a dark
+         forest-green background with a large cover + store buttons
+         ==================================================================== -->
+    <section class="section featured" id="latest">
+      <div class="container">
+        <div class="featured-grid">
+
+          <!-- Left: large tilted cover with a "new release" badge -->
+          <div class="featured-cover-wrap reveal">
+            <span class="badge">New · 2026</span>
+            <div class="book-cover featured-cover tint-1">
+              <img src="https://images.pexels.com/photos/16740223/pexels-photo-16740223.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1000&h=1500" alt="Large cover of The Winter Cartographer">
+              <span class="cover-ornament">❦</span>
+              <div class="cover-text">
+                <span class="cover-title">The Winter Cartographer</span>
+                <span class="cover-author">Never Junior</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: details, long description, press quote, purchase links -->
+          <div class="featured-info reveal">
+            <div class="section-kicker">
+              <span class="chapter">Chapter III — Latest Release</span>
+              <span class="rule"></span>
+            </div>
+            <h2 class="featured-title">The Winter Cartographer</h2>
+
+            <!-- Quick facts about the book -->
+            <ul class="featured-meta">
+              <li>Thornfield &amp; Vale</li>
+              <li>368 Pages</li>
+              <li>ISBN 978-1-4087-2214-6</li>
+              <li>Hardcover · Ebook · Audio</li>
+            </ul>
+
+            <p class="featured-desc">In the village of Kesslin, winter does not end — it
+              accumulates. When a young cartographer arrives to chart the valley for a
+              national atlas, he finds streets that move between visits, names missing from
+              the census, and a widow who remembers a version of the village no map has ever
+              recorded.</p>
+            <p class="featured-desc">What begins as a survey becomes a séance with place
+              itself: a novel about the stories a landscape keeps, and the price of drawing a
+              border around what was never still. Junior's most ambitious book to date — a
+              love letter to the villages that only exist when someone is looking.</p>
+
+            <!-- A pull-quote from a (fictional) review -->
+            <blockquote class="press-quote">
+              “A quiet marvel — Junior writes snow the way other writers write music.”
+              <cite>— The Meridian Review</cite>
+            </blockquote>
+
+            <!-- Placeholder purchase links (swap the hrefs for real store URLs) -->
+            <div class="store-links">
+              <a href="#" class="store-btn">Amazon</a>
+              <a href="#" class="store-btn">Kindle</a>
+              <a href="#" class="store-btn">Barnes &amp; Noble</a>
+              <a href="#" class="store-btn">Audiobook</a>
+            </div>
+            <p class="store-note">Also available at independent bookshops everywhere — ask them to order it in.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. BLOG / NEWS — grid of 3 post preview cards (static placeholder content)
+         ==================================================================== -->
+    <section class="section blog" id="blog">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <div class="section-kicker">
+            <span class="chapter">Chapter IV</span>
+            <span class="rule"></span>
+          </div>
+          <h2 class="section-title">Notes &amp; News</h2>
+          <p class="section-sub">Dispatches from the desk — drafts, reading lists, and where
+            to find me reading aloud.</p>
+        </div>
+
+        <div class="blog-grid">
+
+          <!-- Post 1 -->
+          <article class="post-card reveal">
+            <span class="post-index">No. 01</span>
+            <div class="post-top">
+              <time class="post-date" datetime="2026-01-14">January 14, 2026</time>
+              <span class="post-tag">Craft</span>
+            </div>
+            <h3 class="post-title">On Writing Slow</h3>
+            <p class="post-excerpt">The third draft is where a book finally tells you what it
+              wants to be. Notes from a winter of crossing out, and why the delete key is a
+              kind of listening…</p>
+            <a href="#" class="read-more">Read More <span class="arrow">→</span></a>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="post-card reveal">
+            <span class="post-index">No. 02</span>
+            <div class="post-top">
+              <time class="post-date" datetime="2025-12-03">December 3, 2025</time>
+              <span class="post-tag">Books</span>
+            </div>
+            <h3 class="post-title">The Winter Cartographer: A Reading List</h3>
+            <p class="post-excerpt">The lost atlases, parish memoirs, and one impossible diary
+              that quietly shaped the new novel — with notes on where to find them…</p>
+            <a href="#" class="read-more">Read More <span class="arrow">→</span></a>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="post-card reveal">
+            <span class="post-index">No. 03</span>
+            <div class="post-top">
+              <time class="post-date" datetime="2025-11-20">November 20, 2025</time>
+              <span class="post-tag">News</span>
+            </div>
+            <h3 class="post-title">Spring 2026: Tour Dates &amp; Signed Editions</h3>
+            <p class="post-excerpt">Ten cities, three independent bookshops, and one very full
+              suitcase. Signed first editions will be available while they last…</p>
+            <a href="#" class="read-more">Read More <span class="arrow">→</span></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. NEWSLETTER + CONTACT — two cards side by side.
+         Both forms are validated in script.js (no data is sent anywhere).
+         ==================================================================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <div class="section-kicker">
+            <span class="chapter">Chapter V</span>
+            <span class="rule"></span>
+          </div>
+          <h2 class="section-title">Write Back</h2>
+          <p class="section-sub">Letters are still my favourite technology. Join the mailing
+            list, or send a message of your own.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- LEFT: newsletter signup (dark card) -->
+          <div class="newsletter-card reveal">
+            <span class="card-ornament">❦</span>
+            <span class="kicker-light">The Marginalia Letter</span>
+            <h3>Get updates on new releases</h3>
+            <p>One letter a month: early excerpts, tour dates, and the occasional page from
+              the notebook. No noise, and no spam — ever.</p>
+
+            <!-- Newsletter form: validated by JS on submit -->
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <label class="sr-only" for="newsletter-email">Email address</label>
+              <input type="email" id="newsletter-email" placeholder="you@example.com" autocomplete="email">
+              <button type="submit" class="btn btn-brass">Subscribe</button>
+            </form>
+
+            <!-- JS writes the success / error message here -->
+            <p class="form-status" id="newsletter-message" role="status" aria-live="polite"></p>
+
+            <p class="small-note">Join 4,200 readers. Unsubscribe anytime.</p>
+          </div>
+
+          <!-- RIGHT: contact form (paper card) -->
+          <div class="contact-card reveal">
+            <h3>Send a Message</h3>
+            <p class="contact-intro">For rights, events, or simply to say a book stayed with
+              you — my inbox is open.</p>
+
+            <!-- Contact form: name, email, message — all validated by JS -->
+            <form id="contact-form" novalidate>
+
+              <div class="form-row">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" placeholder="Your name" autocomplete="name">
+                <span class="field-error" id="name-error"></span>
+              </div>
+
+              <div class="form-row">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" placeholder="you@example.com" autocomplete="email">
+                <span class="field-error" id="email-error"></span>
+              </div>
+
+              <div class="form-row">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" placeholder="Dear Never Junior…"></textarea>
+                <span class="field-error" id="message-error"></span>
+              </div>
+
+              <button type="submit" class="btn btn-forest">Send Message</button>
+
+              <!-- JS writes the success message here -->
+              <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================================================================
+       8. FOOTER — brand, quick links, social icons, copyright line
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Column 1: brand + tagline -->
+        <div>
+          <a href="#home" class="brand footer-brand">Never Junior <span class="fleuron">❦</span></a>
+          <p class="footer-tag">Stories that stay with you. Written slowly in Harrowgate,
+            read everywhere.</p>
+        </div>
+
+        <!-- Column 2: quick links -->
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#latest">Latest Release</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: social icons (inline SVG, drawn with currentColor) -->
+        <div>
+          <h4 class="footer-heading">Elsewhere</h4>
+          <div class="socials">
+            <!-- Instagram -->
+            <a href="#" class="social-btn" aria-label="Never Junior on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <!-- Twitter / X -->
+            <a href="#" class="social-btn" aria-label="Never Junior on Twitter / X">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.23l-4.88-6.38L6.5 22H3.35l7.24-8.28L1.6 2h6.39l4.41 5.83L18.9 2zm-1.09 18.13h1.72L7.06 3.77H5.21l12.6 16.36z"/>
+              </svg>
+            </a>
+            <!-- Goodreads (a stylised italic "g", its classic mark) -->
+            <a href="#" class="social-btn" aria-label="Never Junior on Goodreads">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <text x="12" y="17.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="17">g</text>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar: copyright (year is filled in by JS) -->
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Never Junior. All rights reserved.</p>
+        <p>Set in Fraunces &amp; Lora · Built with plain HTML, CSS &amp; JS</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ JAVASCRIPT: loaded at the end so the HTML exists first ============ -->
+  <script src="script.js"></script>
+</body>
+</html>
